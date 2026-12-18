@@ -11,7 +11,6 @@ The [open-source research version](https://github.com/chncwang/ClinTrialFinder) 
 ## Selected open-source work
 
 - [InsNet](https://github.com/chncwang/InsNet) — padding-free dynamic batching for instance-dependent neural networks.
-- [LM Perplexity Benchmark](https://github.com/chncwang/LM-Perplexity-Benchmark) — comparing language model perplexity.
 - [laozhongyi](https://github.com/chncwang/laozhongyi) — automatic hyperparameter tuning.
 - [FoolGo](https://github.com/chncwang/FoolGo) — Monte Carlo tree search for Go.
 
