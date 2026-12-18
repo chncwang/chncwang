@@ -1,10 +1,20 @@
- <img align="right" src="https://github-readme-stats.vercel.app/api?username=chncwang&count_private=true&include_all_commits=true"/>
+# Chauncey Wang
 
-  ### AI Developer & Researcher | Building Healthcare AI Tools
+Data scientist, cancer patient, and independent builder of ClinTrialFinder.
 
-  🔬 Developer of [ClinTrialFinder](https://github.com/chncwang/ClinTrialFinder) - AI-powered clinical trial matching system<br>
-  🧬 Applying AI to healthcare challenges, particularly in oncology<br>
-  💻 Working with GPT-4, LLMs, and clinical informatics<br>
-  📍 Open to collaboration on healthcare AI applications
+## Current project
 
-  <br clear="right"/>
+[ClinTrialFinder](https://clintrialfinder.info) helps patients and caregivers discover potentially relevant clinical trials through guided questionnaires, AI-powered eligibility assessment, and evidence-informed ranking.
+
+The [open-source research version](https://github.com/chncwang/ClinTrialFinder) documents the original approach. Active development continues in the web product.
+
+## Selected open-source work
+
+- [InsNet](https://github.com/chncwang/InsNet) — padding-free dynamic batching for instance-dependent neural networks.
+- [LM Perplexity Benchmark](https://github.com/chncwang/LM-Perplexity-Benchmark) — comparing language model perplexity.
+- [laozhongyi](https://github.com/chncwang/laozhongyi) — automatic hyperparameter tuning.
+- [FoolGo](https://github.com/chncwang/FoolGo) — Monte Carlo tree search for Go.
+
+I write about clinical trial evidence, AI reliability, and lessons from building ClinTrialFinder on [Substack](https://chncwang.substack.com).
+
+Open to collaboration on healthcare AI and clinical trial accessibility.
